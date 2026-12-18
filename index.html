@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DVZCLIPS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b14;color:white;font-family:Arial;text-align:center}
+header{background:#111827;padding:25px}
+h1{color:#28a8ff;font-size:34px}
+main{padding:25px}
+.box{background:#151d2e;padding:25px;border-radius:15px;max-width:600px;margin:auto}
+input,button{width:100%;padding:14px;margin:10px 0;border:0;border-radius:8px;font-size:16px}
+button{background:#168cff;color:white;font-weight:bold}
+small{color:#aab5c8}
+</style>
+</head>
+<body>
+<header>
+<h1>DVZCLIPS</h1>
+<p>Seus melhores momentos em clips!</p>
+</header>
+<main>
+<div class="box">
+<h2>Central de Clips</h2>
+<p>Adicione o link de uma live para começar.</p>
+<input id="video" placeholder="Cole o link da live aqui">
+<button onclick="analisar()">Analisar vídeo</button>
+<p id="resultado"></p>
+<small>Plataforma DVZCLIPS</small>
+</div>
+</main>
+<script>
+function analisar(){
+let link=document.getElementById("video").value;
+if(!link){
+document.getElementById("resultado").innerText="Cole um link primeiro!";
+return;
+}
+document.getElementById("resultado").innerText="Link recebido! A análise automática por IA ainda será conectada.";
+}
+</script>
+</body>
+</html>
